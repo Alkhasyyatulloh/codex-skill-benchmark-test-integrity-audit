@@ -1,5 +1,9 @@
 # Benchmark Test Integrity Audit Skill for ChatGPT/Codex
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A benchmark test integrity audit skill for ChatGPT/Codex that audits benchmark tests for contamination, flaky scoring, and cherry-picked results.
 
 This benchmark test integrity audit is for creators and builders who use ChatGPT/Codex and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable benchmark test integrity audit workflow instead of improvising each time.
